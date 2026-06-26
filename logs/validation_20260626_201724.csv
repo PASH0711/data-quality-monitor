@@ -1,0 +1,15 @@
+rule,ticker,date,detail
+missing_field,GOOGL,2026-06-08,'close' is null
+missing_field,AMZN,2026-06-11,'close' is null
+missing_field,META,2026-05-14,'close' is null
+missing_field,DIS,2026-06-25,'close' is null
+missing_field,KO,2026-06-18,'close' is null
+duplicate,MSFT,2026-06-24,ticker+date appears more than once
+duplicate,JNJ,2026-05-13,ticker+date appears more than once
+duplicate,GLD,2026-05-19,ticker+date appears more than once
+stale_price,KO,2026-05-22,close unchanged at 81.0269 for 3 days
+stale_price,PFE,2026-05-22,close unchanged at 25.7900 for 3 days
+outlier,DIS,2026-05-28,move > 15%: 104.18 -> 129.66
+outlier,DIS,2026-05-29,move > 15%: 129.66 -> 101.83
+outlier,WMT,2026-05-28,move > 15%: 118.54 -> 148.63
+outlier,WMT,2026-05-29,move > 15%: 148.63 -> 115.75

@@ -1,0 +1,14 @@
+rule,ticker,date,detail
+missing_field,AMZN,2026-06-11,close is null
+missing_field,DIS,2026-06-25,close is null
+missing_field,KO,2026-06-18,close is null
+missing_field,GOOGL,2026-06-08,close is null
+missing_field,META,2026-05-14,close is null
+stale_price,KO,2026-05-20,close unchanged at 81.02687072753906 for 3 days
+stale_price,PFE,2026-05-20,close unchanged at 25.790000915527344 for 3 days
+outlier,DIS,2026-05-28,25% spike: 103.7300033569336 -> 129.66
+outlier,WMT,2026-05-28,25% spike: 118.9000015258789 -> 148.63
+duplicate,MSFT,2026-06-24,row duplicated
+duplicate,JNJ,2026-05-13,row duplicated
+duplicate,GLD,2026-05-19,row duplicated
+schema_drift,ALL,N/A,simulated: 'volume' column renamed to 'vol' in feed (caught at schema check)
